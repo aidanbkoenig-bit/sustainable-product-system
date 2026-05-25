@@ -1,1 +1,1 @@
-# sustainable-product-system
+# Sustainable Product and Recycling Management System
